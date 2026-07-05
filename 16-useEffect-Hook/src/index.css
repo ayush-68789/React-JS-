@@ -1,0 +1,15 @@
+button{
+    padding: 20px;
+    margin : 20px ; 
+    font-size: larger;
+    border-radius: 30px;
+    background-color: gray;
+    color: white;
+}
+ul{
+    font-size : 40px ;
+    list-style: none;
+}
+li{
+    padding-top: 10px;
+}
