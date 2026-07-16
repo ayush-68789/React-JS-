@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.pageHeading{
+    text-align: center;
+    font-size: 70px;
+    margin-top: 15%;
+}
+
+#error{
+    color : red
+}
