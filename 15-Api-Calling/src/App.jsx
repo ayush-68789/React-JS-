@@ -4,9 +4,7 @@ const App = () => {
 
   const [res , setRes] = useState([]) ; 
   const getData = async () => {
-    let response = await fetch("https://picsum.photos/v2/list"); 
-    let data = await response.json() ;
-    setRes(data) ;  
+  s
   }
 
 // const App = () => {

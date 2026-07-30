@@ -56,7 +56,7 @@ const App = ()=>  {
       company: "Flipkart",
       img: "https://th.bing.com/th/id/OIP.OQrbMsmN86RrB-hXq7AfSQHaHY?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
       posted: "Today",
-      role: "MERN Stack Developer",
+      role: "MERN Developer",
       type: "Full-Time",
       experience: "Fresher",
       salary: "$110/hr",
